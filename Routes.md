@@ -1,4 +1,3 @@
-# Routes
 ## Container Table
  - GET /containers - Get all containers
  - GET /containers/:id - Get a specific container by ID
