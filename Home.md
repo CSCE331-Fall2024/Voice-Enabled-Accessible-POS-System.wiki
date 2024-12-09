@@ -136,5 +136,5 @@ The Panda Express POS (Point-of-Sale) and Inventory System is a comprehensive so
 ---
 
 ## Project Repository
-1. Primary Repository: [GitHub Repository 1](https://github.com/CSCE331-Fall2024/project-3-team-4b)
-2. Secondary Repository: [GitHub Repository 2](https://github.com/ChandlerNgo/project-3-team-4b)
+1. Primary Repository: [Repository 1](https://github.com/CSCE331-Fall2024/project-3-team-4b)
+2. Secondary Repository: [Repository 2](https://github.com/ChandlerNgo/project-3-team-4b)
