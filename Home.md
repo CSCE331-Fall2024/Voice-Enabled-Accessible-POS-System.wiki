@@ -99,6 +99,48 @@ The Panda Express POS (Point-of-Sale) and Inventory System is a comprehensive so
 
 ---
 
+## Development Process
+
+### Agile Methodology
+- Sprints for iterative development and delivery.
+- Daily stand-ups and bi-weekly retrospectives.
+
+### Sprint Highlights
+- **Sprint 1**: Initial setup, basic UI, and database schema design.
+- **Sprint 2**: Core functionality for POS and inventory systems.
+- **Sprint 3**: API integrations and advanced reporting features.
+
+### Tools
+- **Version Control**: Git (commits synced to two repositories).
+- **Task Management**: Google Sheets for tracking progress.
+
+---
+
+## Challenges and Solutions
+1. **Handling Large Datasets**
+   - Optimized queries for performance.
+   - Indexed database tables.
+2. **Third-Party API Integration**
+   - Built mock endpoints for testing.
+   - Allocated additional time in sprints for debugging.
+3. **Flooding During Development**
+   - Remote collaboration tools ensured uninterrupted progress.
+
+---
+
+## Deployment
+- **Frontend**: Hosted on Vercel.
+- **Backend**: Hosted on Vercel.
+- **Database**: PostgreSQL on AWS.
+
+---
+
+## Project Repository
+1. Primary Repository: [GitHub Repository 1](https://github.com/CSCE331-Fall2024/project-3-team-4b)
+2. Secondary Repository: [GitHub Repository 2](https://github.com/ChandlerNgo/project-3-team-4b)
+
+---
+
 # Routes
 ## Container Table
  - GET /containers - Get all containers
@@ -156,46 +198,4 @@ The Panda Express POS (Point-of-Sale) and Inventory System is a comprehensive so
  - POST /menu-items - Create a new menu item
  - PUT /menu-items/:id - Update a specific menu item by ID
  - DELETE /menu-items/:id - Delete a specific menu item by ID
-
----
-
-## Development Process
-
-### Agile Methodology
-- Sprints for iterative development and delivery.
-- Daily stand-ups and bi-weekly retrospectives.
-
-### Sprint Highlights
-- **Sprint 1**: Initial setup, basic UI, and database schema design.
-- **Sprint 2**: Core functionality for POS and inventory systems.
-- **Sprint 3**: API integrations and advanced reporting features.
-
-### Tools
-- **Version Control**: Git (commits synced to two repositories).
-- **Task Management**: Google Sheets for tracking progress.
-
----
-
-## Challenges and Solutions
-1. **Handling Large Datasets**
-   - Optimized queries for performance.
-   - Indexed database tables.
-2. **Third-Party API Integration**
-   - Built mock endpoints for testing.
-   - Allocated additional time in sprints for debugging.
-3. **Flooding During Development**
-   - Remote collaboration tools ensured uninterrupted progress.
-
----
-
-## Deployment
-- **Frontend**: Hosted on Vercel.
-- **Backend**: Hosted on Vercel.
-- **Database**: PostgreSQL on AWS.
-
----
-
-## Project Repository
-1. Primary Repository: [GitHub Repository 1](https://github.com/CSCE331-Fall2024/project-3-team-4b)
-2. Secondary Repository: [GitHub Repository 2](https://github.com/ChandlerNgo/project-3-team-4b)
 
